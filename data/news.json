@@ -1,125 +1,125 @@
 {
-  "updated_at": "2026-11-30T23:16:06.187Z",
+  "updated_at": "2026-12-02T07:47:27.950Z",
   "items": [
     {
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "source": "OpenAI",
-      "published": "2026-11-30T08:00:00.000Z"
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "source": "Google DeepMind",
+      "published": "2026-12-01T17:01:46.000Z"
     },
     {
-      "title": "People must remain in control of the future",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "source": "OpenAI",
-      "published": "2026-11-30T00:00:00.000Z"
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "source": "Google DeepMind",
+      "published": "2026-12-01T16:58:29.000Z"
     },
     {
-      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
       "source": "OpenAI",
-      "published": "2026-11-30T00:00:00.000Z"
+      "published": "2026-12-01T16:30:00.000Z"
     },
     {
-      "title": "A mystery cybersecurity paper is sowing panic in the AI world",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "source": "TechCrunch",
+      "published": "2026-12-01T23:45:58.000Z"
+    },
+    {
+      "title": "You can now use Claude by talking to your Apple Watch",
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "source": "TechCrunch",
+      "published": "2026-12-01T23:25:16.000Z"
+    },
+    {
+      "title": "Google will allow you to opt out of AI training without losing your search history",
+      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
       "source": "The Verge",
-      "published": "2026-11-30T23:06:28.000Z"
+      "published": "2026-12-01T22:15:33.000Z"
     },
     {
-      "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
-      "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "source": "TechCrunch",
+      "published": "2026-12-01T21:31:12.000Z"
+    },
+    {
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "source": "TechCrunch",
+      "published": "2026-12-01T21:21:29.000Z"
+    },
+    {
+      "title": "Anthropic seemed poised to end privacy — then its research dropped",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "source": "The Verge",
+      "published": "2026-12-01T21:07:43.000Z"
+    },
+    {
+      "title": "There’s a lot of open-source robotics data all of a sudden",
+      "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "source": "TechCrunch",
+      "published": "2026-12-01T20:50:04.000Z"
+    },
+    {
+      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+      "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+      "source": "The Verge",
+      "published": "2026-12-01T20:45:10.000Z"
+    },
+    {
+      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
       "source": "Ars Technica",
-      "published": "2026-11-30T22:19:21.000Z"
+      "published": "2026-12-01T19:17:08.000Z"
     },
     {
-      "title": "State of Open Source on Hugging Face: Fall 2026",
-      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "title": "Muse Charm launches this week, and it’s going on sale today",
+      "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+      "source": "The Verge",
+      "published": "2026-12-01T17:34:13.000Z"
+    },
+    {
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
       "source": "Hugging Face",
-      "published": "2026-11-30T22:15:02.000Z"
+      "published": "2026-12-01T15:56:55.000Z"
     },
     {
-      "title": "China’s new export rules may block US access to robotics hardware",
-      "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-      "source": "Ars Technica",
-      "published": "2026-11-30T22:07:30.000Z"
-    },
-    {
-      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-      "source": "TechCrunch",
-      "published": "2026-11-30T21:17:40.000Z"
-    },
-    {
-      "title": "The College Board says SAT test taker data was breached with help from AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
-      "source": "The Verge",
-      "published": "2026-11-30T20:32:52.000Z"
-    },
-    {
-      "title": "Amazon takes another shot at productivity software, this time with AI agents",
-      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-      "source": "Ars Technica",
-      "published": "2026-11-30T20:13:36.000Z"
-    },
-    {
-      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-      "source": "TechCrunch",
-      "published": "2026-11-30T20:09:28.000Z"
-    },
-    {
-      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-      "source": "The Verge",
-      "published": "2026-11-30T19:14:07.000Z"
-    },
-    {
-      "title": "AI has helped crack the No. 1 problem in math. What now?",
-      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-      "source": "MIT Technology Review",
-      "published": "2026-11-30T18:19:07.000Z"
-    },
-    {
-      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
-      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
-      "source": "Ars Technica",
-      "published": "2026-11-30T17:22:08.000Z"
-    },
-    {
-      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-      "source": "TechCrunch",
-      "published": "2026-11-30T17:00:00.000Z"
-    },
-    {
-      "title": "Google backtracks on controversial AI training policy",
-      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-      "source": "TechCrunch",
-      "published": "2026-11-30T16:44:41.000Z"
-    },
-    {
-      "title": "Here’s what you need to know about AI’s potential threat to encryption",
-      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-      "source": "MIT Technology Review",
-      "published": "2026-11-30T16:40:30.000Z"
-    },
-    {
-      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
       "source": "Hugging Face",
-      "published": "2026-11-30T16:17:39.000Z"
+      "published": "2026-12-01T15:50:26.000Z"
     },
     {
-      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
-      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-      "source": "TechCrunch",
-      "published": "2026-11-30T16:15:45.000Z"
-    },
-    {
-      "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
-      "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+      "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+      "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
       "source": "The Verge",
-      "published": "2026-11-30T15:15:41.000Z"
+      "published": "2026-12-01T15:21:28.000Z"
+    },
+    {
+      "title": "Building the next cognitive network",
+      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-01T15:00:00.000Z"
+    },
+    {
+      "title": "Securing the enterprise with AI detection and response",
+      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-01T13:00:00.000Z"
+    },
+    {
+      "title": "Raising the stakes for enterprise networks with AI modernization",
+      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-01T12:00:00.000Z"
+    },
+    {
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-01T10:25:16.000Z"
     }
   ]
 }
