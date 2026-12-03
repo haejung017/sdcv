@@ -1,125 +1,107 @@
 {
-  "updated_at": "2026-12-02T07:47:27.950Z",
+  "updated_at": "2026-12-03T12:26:37.928Z",
   "items": [
     {
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "source": "Google DeepMind",
-      "published": "2026-12-01T17:01:46.000Z"
-    },
-    {
-      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-      "source": "Google DeepMind",
-      "published": "2026-12-01T16:58:29.000Z"
-    },
-    {
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
       "source": "OpenAI",
-      "published": "2026-12-01T16:30:00.000Z"
+      "published": "2026-12-02T20:00:00.000Z"
     },
     {
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "source": "TechCrunch",
-      "published": "2026-12-01T23:45:58.000Z"
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "source": "OpenAI",
+      "published": "2026-12-02T20:00:00.000Z"
     },
     {
-      "title": "You can now use Claude by talking to your Apple Watch",
-      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-      "source": "TechCrunch",
-      "published": "2026-12-01T23:25:16.000Z"
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "source": "Anthropic",
+      "published": "2026-12-02T00:00:00.000Z"
     },
     {
-      "title": "Google will allow you to opt out of AI training without losing your search history",
-      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
       "source": "The Verge",
-      "published": "2026-12-01T22:15:33.000Z"
+      "published": "2026-12-03T10:28:30.000Z"
     },
     {
-      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "source": "Hugging Face",
+      "published": "2026-12-03T05:01:31.000Z"
+    },
+    {
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
       "source": "TechCrunch",
-      "published": "2026-12-01T21:31:12.000Z"
+      "published": "2026-12-03T02:10:36.000Z"
     },
     {
-      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
       "source": "TechCrunch",
-      "published": "2026-12-01T21:21:29.000Z"
+      "published": "2026-12-02T20:46:53.000Z"
     },
     {
-      "title": "Anthropic seemed poised to end privacy — then its research dropped",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-      "source": "The Verge",
-      "published": "2026-12-01T21:07:43.000Z"
-    },
-    {
-      "title": "There’s a lot of open-source robotics data all of a sudden",
-      "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
       "source": "TechCrunch",
-      "published": "2026-12-01T20:50:04.000Z"
+      "published": "2026-12-02T19:29:16.000Z"
     },
     {
-      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
-      "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-      "source": "The Verge",
-      "published": "2026-12-01T20:45:10.000Z"
-    },
-    {
-      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
       "source": "Ars Technica",
-      "published": "2026-12-01T19:17:08.000Z"
+      "published": "2026-12-02T19:21:36.000Z"
     },
     {
-      "title": "Muse Charm launches this week, and it’s going on sale today",
-      "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
       "source": "The Verge",
-      "published": "2026-12-01T17:34:13.000Z"
+      "published": "2026-12-02T19:01:43.000Z"
     },
     {
-      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-      "source": "Hugging Face",
-      "published": "2026-12-01T15:56:55.000Z"
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "source": "TechCrunch",
+      "published": "2026-12-02T17:02:00.000Z"
     },
     {
-      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-      "source": "Hugging Face",
-      "published": "2026-12-01T15:50:26.000Z"
+      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "source": "TechCrunch",
+      "published": "2026-12-02T16:55:23.000Z"
     },
     {
-      "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
-      "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+      "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
       "source": "The Verge",
-      "published": "2026-12-01T15:21:28.000Z"
+      "published": "2026-12-02T16:00:00.000Z"
     },
     {
-      "title": "Building the next cognitive network",
-      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-      "source": "MIT Technology Review",
-      "published": "2026-12-01T15:00:00.000Z"
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "source": "Hugging Face",
+      "published": "2026-12-02T15:59:23.000Z"
     },
     {
-      "title": "Securing the enterprise with AI detection and response",
-      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-      "source": "MIT Technology Review",
-      "published": "2026-12-01T13:00:00.000Z"
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "source": "Hugging Face",
+      "published": "2026-12-02T15:06:47.000Z"
     },
     {
-      "title": "Raising the stakes for enterprise networks with AI modernization",
-      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-      "source": "MIT Technology Review",
-      "published": "2026-12-01T12:00:00.000Z"
+      "title": "OpenAI just dropped the cost of Dots by $80 a month",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+      "source": "The Verge",
+      "published": "2026-12-02T14:30:00.000Z"
     },
     {
-      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-      "source": "MIT Technology Review",
-      "published": "2026-12-01T10:25:16.000Z"
+      "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+      "url": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+      "source": "The Verge",
+      "published": "2026-12-02T12:27:57.000Z"
     }
   ]
 }
