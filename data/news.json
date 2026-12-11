@@ -1,119 +1,125 @@
 {
-  "updated_at": "2026-12-10T00:43:54.489Z",
+  "updated_at": "2026-12-11T03:13:01.785Z",
   "items": [
     {
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "source": "OpenAI",
-      "published": "2026-12-09T18:00:00.000Z"
+      "title": "Accurate, robust transcription for real-world audio",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "source": "Google DeepMind",
+      "published": "2026-12-10T17:06:40.000Z"
     },
     {
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "title": "Investing in San Francisco",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
       "source": "OpenAI",
-      "published": "2026-12-09T16:00:00.000Z"
+      "published": "2026-12-10T15:00:00.000Z"
     },
     {
-      "title": "How much water and electricity does AI use?",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "title": "Honoring human rights defenders",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
       "source": "OpenAI",
-      "published": "2026-12-09T09:00:00.000Z"
+      "published": "2026-12-10T14:00:00.000Z"
     },
     {
-      "title": "Nvidia just issued a slew of new warnings about problems with its business",
-      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "source": "Google DeepMind",
+      "published": "2026-12-10T13:59:25.000Z"
+    },
+    {
+      "title": "Additional privacy information for Australian users",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "source": "OpenAI",
+      "published": "2026-12-10T12:00:00.000Z"
+    },
+    {
+      "title": "Reconstructing molecular structures with AI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "source": "OpenAI",
+      "published": "2026-12-10T08:00:00.000Z"
+    },
+    {
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "source": "Anthropic",
+      "published": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
       "source": "TechCrunch",
-      "published": "2026-12-10T00:38:14.000Z"
+      "published": "2026-12-11T00:55:42.000Z"
     },
     {
-      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
       "source": "The Verge",
-      "published": "2026-12-09T23:19:04.000Z"
+      "published": "2026-12-10T21:59:56.000Z"
     },
     {
-      "title": "Former product chief at X launches trust infrastructure startup called Foil",
-      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "source": "The Verge",
+      "published": "2026-12-10T21:28:16.000Z"
+    },
+    {
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
       "source": "TechCrunch",
-      "published": "2026-12-09T22:26:39.000Z"
+      "published": "2026-12-10T21:20:03.000Z"
     },
     {
-      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "title": "Google engineer resigns over ‘reckless pace of AI development’",
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
       "source": "TechCrunch",
-      "published": "2026-12-09T22:19:32.000Z"
+      "published": "2026-12-10T21:14:59.000Z"
     },
     {
-      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-      "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-      "source": "TechCrunch",
-      "published": "2026-12-09T21:48:56.000Z"
-    },
-    {
-      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-      "source": "TechCrunch",
-      "published": "2026-12-09T21:17:22.000Z"
-    },
-    {
-      "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
-      "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+      "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
       "source": "Ars Technica",
-      "published": "2026-12-09T21:15:28.000Z"
+      "published": "2026-12-10T19:48:22.000Z"
     },
     {
-      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "title": "Google’s new Gemini transcription models are built right into the app",
+      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "source": "The Verge",
+      "published": "2026-12-10T19:29:32.000Z"
+    },
+    {
+      "title": "The Open Data Behind Nemotron Models",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
       "source": "Hugging Face",
-      "published": "2026-12-09T19:14:53.000Z"
+      "published": "2026-12-10T19:15:09.000Z"
     },
     {
-      "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
-      "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "source": "TechCrunch",
+      "published": "2026-12-10T18:49:39.000Z"
+    },
+    {
+      "title": "Cryptography for normies",
+      "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
       "source": "The Verge",
-      "published": "2026-12-09T18:20:18.000Z"
+      "published": "2026-12-10T17:37:01.000Z"
     },
     {
-      "title": "The transition to post-quantum cryptography is urgent but confusing",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
-      "source": "The Verge",
-      "published": "2026-12-09T17:34:17.000Z"
+      "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+      "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+      "source": "Ars Technica",
+      "published": "2026-12-10T17:25:57.000Z"
     },
     {
-      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "title": "Instinct brings its AI agent to Google Messages with RCS support",
+      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "source": "TechCrunch",
+      "published": "2026-12-10T16:39:55.000Z"
+    },
+    {
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
       "source": "Hugging Face",
-      "published": "2026-12-09T17:04:49.000Z"
-    },
-    {
-      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-      "source": "MIT Technology Review",
-      "published": "2026-12-09T14:54:05.000Z"
-    },
-    {
-      "title": "Google is rolling out its Gemini AI agent for work",
-      "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-      "source": "The Verge",
-      "published": "2026-12-09T14:30:00.000Z"
-    },
-    {
-      "title": "Fraud prevention as a catalyst for growth",
-      "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
-      "source": "MIT Technology Review",
-      "published": "2026-12-09T14:22:13.000Z"
-    },
-    {
-      "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
-      "source": "The Verge",
-      "published": "2026-12-09T12:00:00.000Z"
-    },
-    {
-      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
-      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
-      "source": "Simon Willison",
-      "published": "2026-12-09T04:01:29.000Z"
+      "published": "2026-12-10T15:05:52.000Z"
     }
   ]
 }
