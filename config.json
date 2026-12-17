@@ -8,8 +8,11 @@
     { "name": "TheClimb",  "repo": "haejung017/TheClimb",  "baseline": "de2997c786a821325544b79215f1cbe5668ba8c6", "exclude": [] },
     { "name": "POCRD",     "repo": "haejung017/POCRD",     "baseline": "89d452cf3a0e158388d5de6d75e56c016cb6257d", "exclude": [] },
     { "name": "Vela",      "repo": "haejung017/Vela",      "baseline": null, "exclude": [] },
-    { "name": "Gemayob",   "repo": "haejung017/gemayob",   "baseline": null, "branch": "iterations",
-      "exclude": ["games/vera-maker.js", "games/gillian-body.js", "games/nova-recipe.js", "games/girl-recipe.js", "games/peach-fuzz.js", "games/skin-pores.js", "games/skin-base.js", "games/fuzz-spots.js", "js/logo.js"] }
+    { "name": "Gemayob",   "repo": "haejung017/gemayob",   "baseline": null, "branch": "app",
+      "exclude": ["games/vera-maker.js", "games/gillian-body.js", "games/nova-recipe.js", "games/girl-recipe.js", "games/peach-fuzz.js", "games/skin-pores.js", "games/skin-base.js", "games/fuzz-spots.js", "js/logo.js",
+                  "tools/body_two_template.js", "games/shoulder-shapes.js", "games/expression-swatches.js", "games/move-swatches.js", "games/nova-hair-swatches.js", "js/look-swatches.js",
+                  "games/skin-wrinkles.js", "games/skin-neck.js", "games/epic-pores.js", "games/brows-raw.js", "games/brows-trimmed.js", "games/girl2-recipe.js", "games/girl4-recipe.js",
+                  "games/room-set.js", "games/room-runway.js", "games/room-studio.js", "js/early-pages.js", "tests/fixtures"] }
   ],
   "news": {
     "limit": 20,
