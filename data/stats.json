@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T19:51:05.971Z",
+  "updated_at": "2026-12-17T04:37:46.709Z",
   "projects": [
     {
       "name": "Libriso",
@@ -38,14 +38,14 @@
     },
     {
       "name": "Gemayob",
-      "loc": 51726,
-      "since_sdcv": 61328,
-      "last_commit": "2026-10-31T16:23:26-04:00",
+      "loc": 110666,
+      "since_sdcv": 132931,
+      "last_commit": "2026-12-11T14:30:45-05:00",
       "stale_since": null
     }
   ],
   "totals": {
-    "loc": 124504,
-    "since_sdcv": 63514
+    "loc": 183444,
+    "since_sdcv": 135117
   }
 }

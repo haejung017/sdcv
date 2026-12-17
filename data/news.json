@@ -1,23 +1,17 @@
 {
-  "updated_at": "2026-12-16T19:51:06.446Z",
+  "updated_at": "2026-12-17T04:37:47.011Z",
   "items": [
+    {
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "source": "Google DeepMind",
+      "published": "2026-12-16T20:03:38.000Z"
+    },
     {
       "title": "Advancing frontier cyber defense with Gemini Titanium",
       "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
       "source": "Google DeepMind",
       "published": "2026-12-16T16:00:35.000Z"
-    },
-    {
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "source": "OpenAI",
-      "published": "2026-12-16T00:00:00.000Z"
-    },
-    {
-      "title": "How Brex is testing Daybreak to speed up security reviews",
-      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-      "source": "OpenAI",
-      "published": "2026-12-16T00:00:00.000Z"
     },
     {
       "title": "Advancing the Model Hardware Standard with Arm",
@@ -26,22 +20,34 @@
       "published": "2026-12-16T00:00:00.000Z"
     },
     {
-      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
-      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
-      "source": "Anthropic",
-      "published": "2026-12-15T00:00:00.000Z"
-    },
-    {
-      "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
-      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-      "source": "Anthropic",
-      "published": "2026-12-15T00:00:00.000Z"
-    },
-    {
-      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
       "source": "TechCrunch",
-      "published": "2026-12-16T19:13:34.000Z"
+      "published": "2026-12-17T01:09:22.000Z"
+    },
+    {
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "source": "TechCrunch",
+      "published": "2026-12-17T00:21:58.000Z"
+    },
+    {
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "source": "TechCrunch",
+      "published": "2026-12-16T22:01:11.000Z"
+    },
+    {
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "source": "TechCrunch",
+      "published": "2026-12-16T20:48:54.000Z"
+    },
+    {
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "source": "TechCrunch",
+      "published": "2026-12-16T20:40:00.000Z"
     },
     {
       "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
@@ -62,22 +68,10 @@
       "published": "2026-12-16T18:20:59.000Z"
     },
     {
-      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-      "source": "TechCrunch",
-      "published": "2026-12-16T18:00:00.000Z"
-    },
-    {
       "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
       "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
       "source": "Ars Technica",
       "published": "2026-12-16T17:49:10.000Z"
-    },
-    {
-      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-      "source": "TechCrunch",
-      "published": "2026-12-16T17:39:53.000Z"
     },
     {
       "title": "OpenAI thinks AI agents need to get simpler",
@@ -86,22 +80,10 @@
       "published": "2026-12-16T16:33:19.000Z"
     },
     {
-      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-      "source": "TechCrunch",
-      "published": "2026-12-16T15:54:58.000Z"
-    },
-    {
       "title": "Photoshop and Lightroom will let you disable generative AI",
       "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
       "source": "The Verge",
       "published": "2026-12-16T15:45:27.000Z"
-    },
-    {
-      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-      "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
-      "source": "TechCrunch",
-      "published": "2026-12-16T15:34:04.000Z"
     },
     {
       "title": "Bots have taken over the internet. The data confirms it",
@@ -120,6 +102,24 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
       "source": "The Verge",
       "published": "2026-12-16T13:13:06.000Z"
+    },
+    {
+      "title": "Making data security an advantage in the AI era",
+      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-16T13:00:00.000Z"
+    },
+    {
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "source": "Hugging Face",
+      "published": "2026-12-16T12:20:44.000Z"
+    },
+    {
+      "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+      "source": "Ars Technica",
+      "published": "2026-12-16T12:15:53.000Z"
     }
   ]
 }
